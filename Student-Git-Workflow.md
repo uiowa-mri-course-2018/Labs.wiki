@@ -46,4 +46,11 @@ When we assign you homework, the material probably won't be on your forked repos
 2. Make sure the "upstream" (organizational repository) is the base, and your forked repository is under compare.
 3. Title and give a message to your pull request, and submit it.
 
+## Making Changes To A Pull Request
+Very rarely will a pull request be accepted without some edits being requested. If/When you receive requests for edits, you will go back to the terminal on your local machine and make those edits. Remember to sync with upstream master `git pull --rebase upstream master` before you make the edits
+1. Follow the instructions under "Make Changes and Commit Them".
+2. Push your changes from your machine to your repository.
+    - `git push origin master`
+3. The commit will automatically be added to the pull request, so no further action is needed. If the person who made the requests likes the edits, they will merge the pull request into master, otherwise, if they make more comments, rinse and repeat until the pull request is merged.
 
+You made it! :1st_place_medal: 
