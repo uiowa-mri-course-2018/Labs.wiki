@@ -1,0 +1,2 @@
+# Your Git Workflow
+Welcome to the fabulous (and sometimes intimidating) world of Git! This walk-through will cover [fork](https://help.github.com/articles/fork-a-repo/)/[clone](https://help.github.com/articles/cloning-a-repository/)/[add](https://help.github.com/articles/adding-a-file-to-a-repository-using-the-command-line/)/[commit](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)/[push](https://help.github.com/articles/pushing-to-a-remote/)/[pull](
