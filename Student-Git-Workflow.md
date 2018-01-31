@@ -35,7 +35,7 @@ When we assign you homework, the material probably won't be on your forked repos
 
 ## Make Changes and Commit Them
 1. After you've made changes to your notebook, save it, and type the following in the terminal (assuming you are in the directory that contains the notebook, if you don't remember how to change directories in your terminal, see [here](http://swcarpentry.github.io/shell-novice/02-filedir/)
-    - `git add "your_notebook.ipynb"
+    - `git add "your_notebook.ipynb"`
 2. Commit those changes
     - `git commit -m'ANS: answered questions'`
 3. Push the changes to your origin master repository (your forked repository)
