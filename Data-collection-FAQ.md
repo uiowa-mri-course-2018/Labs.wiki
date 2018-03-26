@@ -1,6 +1,6 @@
 ## MRI safety
 
-Q: Can I have an MRI?  </br>
+Q: Can I have an MRI?  </n>
 A: Below are two links to help you determine whether you are eligible to go into the MRI
 * [Exclusion criteria for participation](https://medicine.uiowa.edu/mri/mri-safety/contraindications-research-mri-procedure)
 * [MRI screening sheet](https://medicine.uiowa.edu/mri/sites/medicine.uiowa.edu.mri/files/Screening%20Sheet%202017.pdf)
