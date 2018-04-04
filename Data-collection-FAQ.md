@@ -29,3 +29,11 @@ A: Yes, we suggest using the [MRI simulator](https://medicine.uiowa.edu/mri/faci
 Q: How do I know when time is available on the mock or the research scanner?  
 A: MRRF has a calendar for scheduling at this [link](https://schedule.iibi.uiowa.edu/Calpendo/?auth=no&resume=%252FphpScheduleIt%252Fschedule.php). If no one in your group has access, one person should sign up.
 
+## Downloading and reconstructing images
+
+Q: Once I complete my scans, how do I access them?   
+A: For our class we will scan under the GE3T_DEV project. We will create a demo of how to access scans in this directory. When you have a project in your lab, you would typically run under that project IRB and protocol title.  
+
+Q: Once I have downloaded my dicoms, how do I reconstruct to nifti files?  
+A: Use [dcm2niix](https://github.com/rordenlab/dcm2niix). We will provide a demo of how get this installed on your virtual machine and how to call it.  
+
