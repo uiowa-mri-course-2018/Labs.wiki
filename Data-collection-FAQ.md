@@ -27,12 +27,15 @@ Q: Can I practice my task with button boxes before the scan?
 A: Yes, we suggest using the [MRI simulator](https://medicine.uiowa.edu/mri/facility-resources/mri-simulator)
 
 Q: How do I know when time is available on the mock or the research scanner?  
-A: MRRF has a calendar for scheduling at this [link](https://schedule.iibi.uiowa.edu/Calpendo/?auth=no&resume=%252FphpScheduleIt%252Fschedule.php). If no one in your group has access, one person should sign up.
+A: MRRF has a calendar for scheduling at this [link](https://schedule.iibi.uiowa.edu/Calpendo/?auth=no&resume=%252FphpScheduleIt%252Fschedule.php). If no one in your group has access, one person should sign up. If you'd rather ask us to check on availability, that is OK too!
+
+Q: When my group is ready to scan, how should we schedule our time on the scanner for the class project?  
+A: There will be a MRRF "Project" dedicated to our class. When you are ready to scan, please coordinate a time with James or Michelle so that you are scanning while one of us can be there to trouble-shoot if needed. Your reservation will be under the class project and this is where your data will be stored after it is collected as well.
 
 ## Downloading and reconstructing images
 
 Q: Once I complete my scans, how do I access them?   
-A: For our class we will scan under the GE3T_DEV project. We will create a demo of how to access scans in this directory. When you have a project in your lab, you would typically run under that project IRB and protocol title.  
+A: For our class we will scan under a project dedicated to our class. Each student will have access to download their data from this project. We will create a demo of how to access scans via the XNAT GUI. When you have a project in your lab, you would typically run under that project IRB and protocol title.  
 
 Q: Once I have downloaded my dicoms, how do I reconstruct to nifti files?  
 A: Use [dcm2niix](https://github.com/rordenlab/dcm2niix). We will provide a demo of how get this installed on your virtual machine and how to call it.  
