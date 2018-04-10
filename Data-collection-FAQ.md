@@ -40,6 +40,15 @@ Middle:3
 Index:2  
 Thumb:1  
 
+Q: Are there SR Box device settings for E-Prime?  
+A:   
+Collection Mode: Presses Only  
+Port:1  
+Baud Rate: 19200  
+CPS: 800  
+Configuration: BRU Unique  
+Emulate device: none  
+
 Q: Can I practice my task with button boxes before the scan?  
 A: Yes, we suggest using the [MRI simulator](https://medicine.uiowa.edu/mri/facility-resources/mri-simulator)
 
