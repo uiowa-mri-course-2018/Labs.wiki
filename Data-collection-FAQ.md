@@ -21,7 +21,24 @@ Q: What programs can I use to program our task?
 A:  Best to use a program the stimulus computer at MRRF has. We suggest Eprime or Psychopy. Please reach out to James and I for examples if that would help.  
 
 Q: How do I synchronize the start of my task with the start of the first scanner?  
-A: The scanner sends a pulse to the stimulus computer which is encoded as a special character (^) to the stimulus program. So you can set a “wait” screen to start upon sensing a “keypress” of that character.
+A: The scanner sends a pulse to the stimulus computer which is encoded as a special character (^) to the stimulus program. So you can set a “wait” screen to start upon sensing a “keypress” of that character.  
+
+Q: How do I code responses from the SR box(es) in my task? 
+A: The following reflect values associated with each effector response:
+
+*Left Hand*  
+Pinky:A  
+Ring:9  
+Middle:8  
+Index:7  
+Thumb:6  
+
+*Right Hand*  
+Pinky:5  
+Ring:4  
+Middle:3   
+Index:2  
+Thumb:1  
 
 Q: Can I practice my task with button boxes before the scan?  
 A: Yes, we suggest using the [MRI simulator](https://medicine.uiowa.edu/mri/facility-resources/mri-simulator)
