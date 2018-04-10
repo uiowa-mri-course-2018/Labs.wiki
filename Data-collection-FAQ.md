@@ -21,7 +21,8 @@ Q: What programs can I use to program our task?
 A:  Best to use a program the stimulus computer at MRRF has. We suggest Eprime or Psychopy. Please reach out to James and I for examples if that would help.  
 
 Q: How do I synchronize the start of my task with the start of the first scanner?  
-A: The scanner sends a pulse to the stimulus computer which is encoded as a special character (^) to the stimulus program. So you can set a “wait” screen to start upon sensing a “keypress” of that character.  
+A: The scanner sends a pulse to the stimulus computer which is encoded as a special character (^) to the stimulus program. So you can set a “wait” screen to start upon sensing a “keypress” of that character. When you are scanning, you will also need to ensure the trigger and response box devices in the control room are set to *Manipulandum*.
+
 
 Q: How do I code responses from the SR box(es) in my task? 
 A: The following reflect values associated with each effector response:
